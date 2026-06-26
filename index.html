@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>麥子的創業貸款指南｜鳳凰 × 青創</title>
+<meta name="description" content="政府最便宜的創業資金，前 2 年免息。一頁看懂你走哪條路、能借多少、怎麼申請、要準備什麼。">
+<style>
+  :root{
+    color-scheme: light;
+    --navy:#0B2A4A; --navy2:#143b63; --teal:#0E9F9F; --teal-d:#0b7e7e;
+    --gold:#E0A93B; --gold-d:#c9912a; --bg:#F6F8FB; --card:#FFFFFF;
+    --ink:#15233a; --muted:#5b6b80; --line:#e4e9f0; --good:#0f9d58; --soft:#eef6f6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Segoe UI",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px}
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 55%,var(--teal-d) 130%);color:#fff;
+    padding:54px 0 64px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;
+    background:rgba(255,255,255,.06)}
+  .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:5px 13px;border-radius:999px;font-size:13px;letter-spacing:.5px;margin-bottom:18px}
+  .hero h1{font-size:30px;line-height:1.35;font-weight:800;margin-bottom:14px}
+  .hero h1 span{color:var(--gold)}
+  .hero p{font-size:16px;color:#dbe6f2;max-width:600px}
+  .hero .kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .kpi{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;
+    padding:13px 16px;flex:1;min-width:150px}
+  .kpi b{display:block;font-size:21px;color:#fff}
+  .kpi small{color:#bcd0e6;font-size:12.5px}
+  /* sections */
+  section{padding:30px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:-34px;
+    box-shadow:0 8px 30px rgba(11,42,74,.07);position:relative;z-index:2}
+  h2{font-size:21px;font-weight:800;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:9px}
+  h2 .n{background:var(--soft);color:var(--teal-d);border-radius:9px;font-size:14px;width:30px;height:30px;
+    display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+  .lead{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+  /* age checker */
+  .checker{background:var(--soft);border:1px dashed var(--teal);border-radius:14px;padding:18px}
+  .checker label{font-weight:700;font-size:15px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .checker input{font-size:18px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;width:120px;text-align:center}
+  .checker select{font-size:15px;padding:11px;border:1px solid var(--line);border-radius:10px}
+  .btn{background:var(--teal);color:#fff;border:none;padding:12px 20px;border-radius:10px;font-size:15px;
+    font-weight:700;cursor:pointer;transition:.15s}
+  .btn:hover{background:var(--teal-d)}
+  #result{margin-top:14px;font-size:15px;display:none;border-radius:12px;padding:15px 16px;border:1px solid var(--line)}
+  #result.show{display:block}
+  #result.feng{background:#fff7e9;border-color:var(--gold)}
+  #result.qing{background:#eaf6ef;border-color:var(--good)}
+  #result.no{background:#fdecec;border-color:#e07a7a}
+  #result b{font-size:16px}
+  /* tables */
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:6px}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:440px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-weight:700}
+  tr:nth-child(even) td{background:#fafcfe}
+  .hl{color:var(--teal-d);font-weight:800}
+  /* steps */
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:none}
+  .step .dot{flex:none;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+  .step.red .dot{background:var(--gold-d)}
+  .step h4{font-size:15.5px;margin-bottom:2px}
+  .step p{font-size:13.5px;color:var(--muted)}
+  .step .t{margin-left:auto;font-size:12px;color:var(--teal-d);font-weight:700;white-space:nowrap}
+  /* checklist */
+  ul.chk{list-style:none;margin-top:8px}
+  ul.chk li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--line);font-size:14.5px}
+  ul.chk li:before{content:"☐";position:absolute;left:4px;top:8px;color:var(--teal);font-size:16px}
+  ul.chk li:last-child{border-bottom:none}
+  ul.chk small{color:var(--muted);display:block;font-size:12.5px}
+  /* qbox */
+  .q{background:var(--soft);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;padding:12px 15px;margin-top:10px}
+  .q b{color:var(--navy)}
+  /* notice */
+  .notice{background:#fff7e9;border:1px solid var(--gold);border-radius:12px;padding:14px 16px;font-size:13.5px;margin-top:14px}
+  .notice b{color:var(--gold-d)}
+  /* cta */
+  .cta{background:linear-gradient(135deg,var(--navy),var(--teal-d));color:#fff;border-radius:18px;
+    padding:30px 24px;text-align:center;margin-top:8px}
+  .cta h3{font-size:21px;margin-bottom:8px}
+  .cta p{color:#dbe6f2;font-size:14.5px;max-width:520px;margin:0 auto 18px}
+  .cta a{display:inline-block;background:var(--gold);color:#3a2a05;font-weight:800;text-decoration:none;
+    padding:13px 30px;border-radius:11px;font-size:16px}
+  .cta a:hover{background:var(--gold-d);color:#fff}
+  /* footer */
+  footer{padding:28px 0 50px;color:var(--muted);font-size:12px;text-align:center}
+  footer a{color:var(--teal-d)}
+  .disc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:12px;
+    color:var(--muted);margin-top:16px;text-align:left;line-height:1.6}
+  @media(min-width:640px){.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">3Q 孵化所 ｜ 創業陪跑</span>
+    <h1>麥子，這是<span>政府最便宜的一筆創業錢</span><br>前 2 年免息，我陪你辦到撥款。</h1>
+    <p>一頁看懂：你走哪條路、最多能借多少、利息多低、怎麼申請、要準備什麼。資格符合的話，這比任何民間貸款都划算——該拿。</p>
+    <div class="kpis">
+      <div class="kpi"><b>最高 200 萬</b><small>依計畫核給</small></div>
+      <div class="kpi"><b>前 2 年 0 利息</b><small>政府全額補貼</small></div>
+      <div class="kpi"><b>免保證人</b><small>信保基金保證</small></div>
+      <div class="kpi"><b>最長 7 年</b><small>按月攤還</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section style="padding-top:0">
+    <div class="card">
+      <h2><span class="n">1</span>先確認：你走哪一條路？</h2>
+      <p class="lead">關鍵是年齡。男生滿 45 歲走「鳳凰」；未滿 45 走「青創」。輸入年齡馬上知道。</p>
+      <div class="checker">
+        <label>輸入你的年齡，選性別：</label>
+        <div class="row">
+          <input id="age" type="number" min="18" max="80" placeholder="例 46" inputmode="numeric">
+          <select id="sex">
+            <option value="m">男性</option>
+            <option value="f">女性</option>
+          </select>
+          <button class="btn" onclick="checkPath()">看結果</button>
+        </div>
+        <div id="result"></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:6px">
+    <h2><span class="n">2</span>兩條路，並排比較</h2>
+    <p class="lead">兩條都是政府政策性貸款，利率一樣低、都靠信保基金保證、計畫書與文件幾乎共用。</p>
+    <div class="scroll">
+      <table>
+        <tr><th>項目</th><th>微型創業鳳凰（勞動部）</th><th>青年創業及啟動金（經濟部）</th></tr>
+        <tr><td>年齡</td><td class="hl">男 45–65／女未滿 45／離島 65 以下</td><td class="hl">18–45 歲</td></tr>
+        <tr><td>額度</td><td>最高 200 萬（免登記小規模 50 萬）</td><td>準備金 200 萬＋週轉 400 萬＋資本 1,200 萬</td></tr>
+        <tr><td>利率</td><td>約 2.295%（會浮動）</td><td>約 2.295%（會浮動）</td></tr>
+        <tr><td>利息優惠</td><td class="hl">前 2 年免息</td><td class="hl">100 萬以下補貼 5 年利息</td></tr>
+        <tr><td>保證人</td><td>免（信保基金保證）</td><td>多由信保基金保證</td></tr>
+        <tr><td>期限</td><td>最長 7 年</td><td>依用途最長 6–10 年</td></tr>
+        <tr><td>創業研習</td><td>3 年內 ≥ 18 小時</td><td>3 年內 ≥ 20 小時或 2 學分</td></tr>
+        <tr><td>事業登記</td><td>未滿 5 年</td><td>未滿 5 年</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>你能拿到的條件（鳳凰）</h2>
+    <p class="lead">前 2 年完全免息，借款人這段期間「利息 = 0」。下面是不同額度的實際還款，數字以 7 年期、利率 2.295%、前 2 年免息估算。</p>
+    <div class="scroll">
+      <table>
+        <tr><th>申貸額</th><th>前 2 年月付</th><th>第 3 年起每月（本息）</th><th>你的總利息（7 年）</th></tr>
+        <tr><td>50 萬</td><td class="hl">利息 0</td><td>約 8,800 元</td><td>約 3 萬</td></tr>
+        <tr><td>100 萬</td><td class="hl">利息 0</td><td>約 17,700 元</td><td>約 6 萬</td></tr>
+        <tr><td>200 萬</td><td class="hl">利息 0</td><td>約 35,300 元</td><td>約 12 萬</td></tr>
+      </table>
+    </div>
+    <div class="notice"><b>怎麼抓額度？</b> 開辦／設備＋6 個月週轉金－自有資金 ＝ 建議申貸額。自備 20–30% 自有資金，過件率更高。<b>別一次頂額申請</b>——先求過，再求多。</div>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>申請流程（約 8–14 週）</h2>
+    <p class="lead">最容易卡的是第 1 步「研習時數」和第 4 步「顧問訪視」。研習報名和寫計畫書可以同時進行，別等。</p>
+    <div class="card" style="margin-top:6px;padding:6px 20px">
+      <div class="step"><div class="dot">1</div><div><h4>上創業研習課程 ≥ 18 小時</h4><p>線上 beboss 平台即可，上完拿證書。</p></div><div class="t">1–3 週</div></div>
+      <div class="step"><div class="dot">2</div><div><h4>寫創業貸款計畫書＋備文件</h4><p>用我給你的計畫書範本填，補上你的實際數字。</p></div><div class="t">1–2 週</div></div>
+      <div class="step"><div class="dot">3</div><div><h4>送件初審</h4><p>受理單位確認文件齊全。</p></div><div class="t">1–2 週</div></div>
+      <div class="step"><div class="dot">4</div><div><h4>創業顧問實地訪視</h4><p>陪伴師到現場，協助你把計畫書改到更好。</p></div><div class="t">2–4 週</div></div>
+      <div class="step"><div class="dot">5</div><div><h4>審查委員會</h4><p>勞動部＋信保＋銀行＋專家學者審查。</p></div><div class="t">2–4 週</div></div>
+      <div class="step red"><div class="dot">6</div><div><h4>簽約撥款（本人親辦）</h4><p>到承貸銀行本人簽約、開戶、撥款。</p></div><div class="t">1–2 週</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>要準備的文件</h2>
+    <ul class="chk">
+      <li>申請書＋創業貸款計畫書<small>計畫書是核心，決定過不過</small></li>
+      <li>國民身分證正反面影本</li>
+      <li>稅籍登記證明／事業登記文件<small>已營業者；依業別</small></li>
+      <li>切結書<small>制式表格</small></li>
+      <li>3 個月內聯徵綜合信用報告<small>個人＋事業各一，建議先自己調一份查狀況</small></li>
+      <li>創業研習課程證明（≥ 18 小時）<small>上完課核發，最常卡這步</small></li>
+      <li>租約／設備估價單／裝修報價<small>佐證資金用途</small></li>
+      <li>自有資金證明<small>加分，非必備</small></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>計畫書怎麼寫會過</h2>
+    <p class="lead">審查委員其實只關心三件事。計畫書直接、具體地回答這三題，就過一大半。</p>
+    <div class="q"><b>① 這門生意賺不賺錢？</b><br>目標客群是誰、定價多少、預估每月營收，要有計算依據，不能空泛。</div>
+    <div class="q"><b>② 這筆錢花在哪、值不值得？</b><br>資金用途列清楚，對應到設備與週轉，金額對得起真實報價。</div>
+    <div class="q"><b>③ 你還得起嗎？</b><br>每月淨利要 ≥ 每月還款額——這是委員會一定核對的數字。</div>
+    <div class="notice"><b>會被打回的地雷：</b>頂額但用途含糊、營收灌水沒依據、還款來源說不清、聯徵有瑕疵又沒說明、計畫書像範本沒有自己的數字。</div>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>這幾件只能你本人做</h2>
+    <ul class="chk">
+      <li>本人到銀行簽貸款契約、開戶、撥款<small>不能代簽</small></li>
+      <li>本人調聯徵、必要時臨櫃驗證身分</li>
+      <li>正式送件前，先讓我幫你過目一次計畫書再遞出</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h3>需要有人從頭陪你辦到好嗎？</h3>
+      <p>資格確認 → 研習報名 → 計畫書代寫與優化 → 訪視陪同 → 撥款。整條路我陪你跑，少走冤枉路、提高過件率。</p>
+      <a href="mailto:milk790@gmail.com?subject=創業貸款陪辦諮詢" id="ctaLink">聯絡 3Q ／ 學誼</a>
+    </div>
+    <div class="disc">
+      <b>說明：</b>本頁為 3Q 孵化所提供之創業諮詢輔導資訊整理，屬一般性資訊與導航，<b>非正式法律或財務意見</b>。實際申請資格、貸款額度、利率與核貸結果，以勞動部「微型創業鳳凰」、經濟部「青年創業及啟動金貸款」及承貸金融機構之最新公告與審核為準。簽署貸款契約、保證或任何法律文件前，建議經專業人士確認。<br>
+      資料來源：勞動部微型創業鳳凰貸款要點（114.06.23 修正）、勞動部微型創業鳳凰網（beboss.wda.gov.tw）、經濟部青年創業及啟動金貸款要點。創業諮詢專線 0800-092-957。
+    </div>
+  </section>
+
+  <footer>
+    © 2026 3Q 孵化所 ｜ 創業陪跑　·　為麥子製作
+  </footer>
+
+</div>
+
+<script>
+function checkPath(){
+  var a=parseInt(document.getElementById('age').value,10);
+  var s=document.getElementById('sex').value;
+  var r=document.getElementById('result');
+  r.className='show';
+  if(isNaN(a)){r.classList.add('no');r.innerHTML='請先輸入年齡。';return;}
+  if(a<18){r.classList.add('no');r.innerHTML='<b>未滿 18 歲</b>，兩項政策貸款都需成年，暫不符合。';return;}
+  var feng=(s==='f'&&a<45)||(a>=45&&a<=65);
+  var qing=(a>=18&&a<=45);
+  if(feng){
+    r.classList.add('feng');
+    r.innerHTML='<b>✓ 你走「微型創業鳳凰」</b><br>最高 200 萬、<b>前 2 年免息</b>、免保證人。'+(qing?'（你也同時符合青創，但鳳凰前 2 年免息通常更划算）':'')+' 往下看流程與文件即可。';
+  }else if(qing){
+    r.classList.add('qing');
+    r.innerHTML='<b>✓ 你走「青年創業及啟動金」</b><br>男性未滿 45 不符鳳凰，但青創更適合你：額度更高（週轉 400 萬／資本 1,200 萬），<b>100 萬以下補貼 5 年利息</b>。流程與文件幾乎一樣。';
+  }else{
+    r.classList.add('no');
+    r.innerHTML='<b>目前兩條都不完全符合</b>（年齡超過 65 或男性 45 歲以下又超齡）。建議直接找我或撥 0800-092-957 確認其他方案。';
+  }
+}
+</script>
+</body>
+</html>
